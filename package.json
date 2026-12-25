@@ -1,0 +1,17 @@
+{
+  "name": "newdesk_acp",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "seller": "node --env-file=.env src/seller.js",
+    "buyer": "node --env-file=.env src/buyer.js",
+    "test": "node --test tests/*.test.js"
+  },
+  "dependencies": {
+    "@virtuals-protocol/acp-node": "latest"
+  }
+}
